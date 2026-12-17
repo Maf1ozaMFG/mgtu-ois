@@ -355,6 +355,11 @@ function Result({ answers, setAnswers }) {
       </section>
 
       <section className="card">
+        <h2>Полный рейтинг всех {r.objects.length} программ</h2>
+        <RankList items={r.objects} />
+      </section>
+
+      <section className="card">
         <h2>Проверка продукционными правилами</h2>
         {recs.length ? (
           <>
